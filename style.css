@@ -1,0 +1,382 @@
+/* -------- GLOBAL -------- */
+body {
+    margin: 0;
+    font-family: "Helvetica", sans-serif;
+    background-color: #fffafc; /* very light pastel background */
+    color: #444;
+}
+
+/* Lighter Pastel theme colors */
+:root {
+    --pink: #ffe4eb;     /* very light pastel pink */
+    --purple: #f3e8ff;   /* very light pastel purple */
+    --yellow: #fffce0;   /* very light pastel yellow */
+}
+
+/* -------- HEADER -------- */
+header {
+    width: 100%;
+    background: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #eee;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+nav a {
+    margin-left: 18px;
+    text-decoration: none;
+    color: #444;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #000;
+}
+
+/* -------- HOME -------- */
+.home-section {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.home-section h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.home-section h2 {
+    font-size: 22px;
+    color: gray;
+}
+
+/* Art gallery frames */
+.gallery-frames {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.frame {
+    width: 180px;
+    height: 180px;
+    background: var(--pink);
+    border: 10px solid white;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+.frame.tall {
+    height: 260px;
+}
+
+
+/* -------- ABOUT SECTION -------- */
+#about {
+    padding: 100px 10%; /* increased from 80px */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.about-container-box {
+    display: flex;
+    flex-direction: row;       /* image left, text right */
+    gap: 50px;                 
+    background: white;
+    padding: 40px 50px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    max-width: 1000px;
+    width: 100%;
+    align-items: center;
+    margin: auto;
+    flex-wrap: wrap;           /* keeps layout responsive */
+}
+
+.about-img {
+    width: 300px;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+.about-text {
+    text-align: left;          /* change center → left */
+    max-width: 550px;
+}
+
+.about-text p {
+    font-weight: normal;
+    text-align: left;          /* change center → left */
+}
+
+.about-text h3 {
+    font-weight: normal;
+    text-align: left;          /* change center → left */
+}
+
+
+
+
+
+/* -------- PROJECTS -------- */
+#projects {
+    padding: 80px 10%;
+}
+
+
+#projects .section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+
+.assignment-title {
+    text-align: center;
+    width: 100%;
+    margin: 50px 0 20px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.project-box {
+    background: var(--yellow);
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0px 0px 6px #ccc;
+}
+
+.project-box:hover {
+    background: #fff9b8; 
+}
+
+/* -------- ASSIGNMENT PAGES -------- */
+.assignment-page {
+    padding: 80px 10%;
+}
+
+.hidden {
+    display: none;
+}
+
+.assignment-layout {
+    display: flex;
+    gap: 10px;
+    margin-top: 30px;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.assignment-frame {
+    width: 45%;
+    height: 350px;
+    background: var(--yellow);
+    border: 12px solid white;
+    box-shadow: 0 0 8px #ccc;
+
+
+}
+
+.assignment-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;  
+    border-radius: 15px;
+}
+
+
+
+.assignment-description {
+    width: 50%;
+    background: var(--purple);
+    padding: 25px;
+    border-radius: 10px;
+}
+.project-card {
+    width: 280px;
+    padding: 20px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.project-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.project-card img:hover {
+    transform: scale(1.05);
+}
+
+
+
+
+/* -------- REFLECTION -------- */
+#reflection {
+    padding: 80px 10%;
+}
+
+.reflection-box {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    border: 3px solid #ddd;
+}
+
+.reflection-box img.reflection-image {
+    display: block;        /* makes it a block element */
+    margin: 0 auto 20px;   /* centers horizontally and adds space below */
+    max-width: 60%;        /* makes the image 60% of the container width */
+    height: auto;          /* keeps original aspect ratio */
+    border-radius: 10px;   /* optional: rounded corners */
+}
+
+
+/* -------- HEADER -------- */
+header {
+    width: 100%;
+    background: white;
+    padding: 15px 30px;
+    display: flex;
+    flex-direction: column; /* stack logo and nav vertically */
+    border-bottom: 2px solid #eee;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: left; /* keeps logo on the left */
+}
+
+/* Center navigation links */
+nav {
+    display: flex;
+    justify-content: center; /* center links horizontally */
+    margin-top: 10px; /* space between logo and nav */
+    gap: 25px; /* spacing between links */
+}
+
+nav a {
+    text-decoration: none;
+    color: #444;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #000;
+}
+
+/* -------- HOME: Art gallery frames -------- */
+.gallery-frames {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.frame {
+    width: 220px;   /* increased from 180px */
+    height: 220px;  /* increased from 180px */
+    background: var(--pink);
+    border: 10px solid white;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+    border-radius: 8px; /* optional: slightly rounded corners */
+    overflow: hidden;   /* ensures images don’t overflow the frame */
+}
+
+.frame.tall {
+    height: 300px;  /* increased from 260px */
+}
+
+.frame img {
+    width: 100%;        /* make image fill the frame width */
+    height: 100%;       /* make image fill the frame height */
+    object-fit: cover;  /* crops and scales image to fit frame perfectly */
+    border-radius: 8px; /* optional: match frame rounded corners */
+}
+
+/* -------- HOME: Art gallery frames -------- */
+.gallery-frames {
+    display: flex;
+    justify-content: center;
+    gap: 45px;       /* slightly larger gap between frames */
+    margin-top: 50px;
+}
+
+.frame {
+    width: 320px;    /* increased from 280px */
+    height: 320px;   /* increased from 280px */
+    background: var(--pink);
+    border: 10px solid white;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    overflow: hidden;   /* ensures images don’t overflow the frame */
+}
+
+.frame.tall {
+    height: 420px;   /* increased from 380px */
+}
+
+
+/* -------- CONTACT SECTION -------- */
+#contact {
+    padding: 80px 10%;
+    background: #f2e5f0; /* subtle background to separate it from other sections */
+}
+
+.contact-box {
+    background: rgb(250, 246, 250);
+    padding: 30px;
+    border-radius: 12px;
+    border: 3px solid #faf0f8;
+    text-align: center; /* centers text and links */
+}
+
+.contact-links {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.contact-links li {
+    margin: 10px 0;
+}
+
+.contact-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.contact-links a:hover {
+    color: #0073e6; /* color change on hover */
+}
